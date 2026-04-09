@@ -1,36 +1,28 @@
-from aiogram.types import ReplyKeyboardMarkup,KeyboardButton
-
-def register():
+from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
+def main_menu():
     return ReplyKeyboardMarkup(
         keyboard=[
-            [KeyboardButton(text="Register")]
+            [KeyboardButton(text="Mahsulotlar")],
+            [KeyboardButton(text=" Savatcha")],
+            [KeyboardButton(text="Buyurtmalarim")],
+            [KeyboardButton(text=" Admin panel")]
         ],
         resize_keyboard=True
     )
-
-def start_reply():
-    return ReplyKeyboardMarkup(
-        keyboard=[
-            [KeyboardButton(text="Mahsulotlar"),KeyboardButton(text="Mening buyurtmalarim")],
-            [KeyboardButton(text="Profile")]
-        ],
-        resize_keyboard=True
-    )
-
-def start_reply_admin():
-    return ReplyKeyboardMarkup(
-        keyboard=[
-            [KeyboardButton(text="Mahsulotlar"),KeyboardButton(text="Mening buyurtmalarim")],
-            [KeyboardButton(text="Profile"),KeyboardButton(text="Admin panel")]
-        ],
-        resize_keyboard=True
-    )
-
 def admin_panel():
     return ReplyKeyboardMarkup(
         keyboard=[
-            [KeyboardButton(text="Mahsulotlar qoshish"),KeyboardButton(text="Mahsulotlarni yangilash")],
-            [KeyboardButton(text="Users"),KeyboardButton(text="Orqaga")]
+            [KeyboardButton(text=" Users")],
+            [KeyboardButton(text=" Reklama yuborish")],
+            [KeyboardButton(text=" Barcha buyurtmalar")],
+            [KeyboardButton(text=" Orqaga")]
+        ],
+        resize_keyboard=True
+    )
+def back_menu():
+    return ReplyKeyboardMarkup(
+        keyboard=[
+            [KeyboardButton(text="Orqaga")]
         ],
         resize_keyboard=True
     )
